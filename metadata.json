@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Architect",
+  "description": "A professional, portfolio-grade resume analyzer powered by Gemini AI. Get instant feedback, ATS keyword optimization, and scoring against job descriptions.",
+  "requestFramePermissions": []
+}
